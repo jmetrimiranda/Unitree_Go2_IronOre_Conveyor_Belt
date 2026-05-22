@@ -1,0 +1,38 @@
+# Logs gerados em runtime
+*.log
+push*.log
+/tmp/
+
+# Backups com sufixo (vamos parar de usar, git substitui)
+*.bak.*
+*.backup
+*.old
+*~
+
+# Python bytecode
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Build artifacts ROS 2
+build/
+install/
+log/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS metadata
+.DS_Store
+Thumbs.db
+
+# Backups de migração (já preservados em ~/unitree_go2_edu/backup_pre_migracao/)
+backup_pre_migracao/
+
+# Docker inspect dumps temporários
+dev_nav2_inspect*.json
+imagens_antes_migracao.txt
